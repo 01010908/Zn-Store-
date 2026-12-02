@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>ZN STORE</title>
+
+<style>
+
+body{margin:0;background:#101010;color:white;font-family:Arial}
+
+header{text-align:center;background:#202020;padding:25px;border-bottom:3px solid red}
+
+h1{color:red;font-size:38px}
+
+main{padding:20px}
+
+.card{background:#252525;padding:20px;margin:15px 0;border-radius:12px}
+
+button{background:red;color:white;border:0;padding:12px;border-radius:8px}
+
+.price{color:#ff4444;font-weight:bold}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>ZN STORE</h1>
+
+<p>SUA LOJA • SEU ESTILO</p>
+
+</header>
+
+<main>
+
+<h2>CATÁLOGO</h2>
+
+<div id="produtos"></di
